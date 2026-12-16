@@ -91,7 +91,7 @@
 
 <p align="center">
   <a href="https://github.com/AjaySagar9">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=AjaySagar9&amp;layout=compact&amp;langs_count=6&amp;theme=default&amp;hide_border=true" alt="Most used programming languages in Ajay Sagar's public repositories" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=AjaySagar9&amp;layout=compact&amp;langs_count=8&amp;size_weight=0&amp;count_weight=1&amp;custom_title=Languages%20by%20Repository%20Count&amp;theme=default&amp;hide_border=true" alt="Programming languages by repository count in Ajay Sagar's public repositories" />
   </a>
 </p>
 
