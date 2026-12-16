@@ -95,6 +95,14 @@
   </a>
 </p>
 
+## ⚡ Developer Console
+
+<p align="center">
+  <a href="https://github.com/AjaySagar9?tab=repositories">
+    <img src="./assets/terminal-card.svg" alt="Ajay Sagar's terminal-style MERN developer card" width="100%" />
+  </a>
+</p>
+
 ## 🤝 Let's Connect
 
 <p align="center">
