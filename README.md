@@ -78,6 +78,23 @@
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <a href="https://github.com/AjaySagar9">
+    <img src="https://github-stats-extended.vercel.app/api?username=AjaySagar9&amp;show_icons=true&amp;theme=default&amp;hide_border=true" alt="Ajay Sagar's GitHub stats" height="195" />
+  </a>
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com?user=AjaySagar9&amp;theme=default&amp;hide_border=true" alt="Ajay Sagar's GitHub contribution streak" height="195" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AjaySagar9">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=AjaySagar9&amp;layout=compact&amp;langs_count=6&amp;theme=default&amp;hide_border=true" alt="Most used programming languages in Ajay Sagar's public repositories" />
+  </a>
+</p>
+
 ## 🤝 Let's Connect
 
 <p align="center">
