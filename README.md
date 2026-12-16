@@ -1,38 +1,91 @@
-# Hi, I'm Ajay Sagar 👋
+<p align="center">
+  <img src="./assets/linkedin-banner.png" alt="Ajay Sagar — Full Stack Developer" width="100%" />
+</p>
 
-I'm a B.Tech Computer Science student from Bareilly, India, interested in web and software development. I build full-stack applications with the MERN stack and explore Python, AI, and agent-based systems.
+<h1 align="center">👋 Hi, I'm Ajay Sagar</h1>
 
-[![GitHub](https://img.shields.io/badge/GitHub-AjaySagar9-181717?style=flat&logo=github)](https://github.com/AjaySagar9)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/engineerajay/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=flat&logo=google-chrome&logoColor=white)](https://www.iamajaysagar.me)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=sajaysagar346%40gmail.com)
+<p align="center">
+  <strong>🎓 B.Tech Computer Science Student&nbsp; · &nbsp;💻 Full-Stack Developer&nbsp; · &nbsp;🤖 AI Builder</strong>
+</p>
 
-## About me
+<p align="center">
+  I build full-stack web apps with the MERN stack and explore AI-powered applications and agent workflows.
+</p>
+
+<p align="center">
+  <a href="https://github.com/AjaySagar9"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&amp;logo=github" alt="GitHub profile" /></a>
+  <a href="https://www.linkedin.com/in/engineerajay/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin" alt="Connect on LinkedIn" /></a>
+  <a href="https://www.iamajaysagar.me"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&amp;logo=google-chrome" alt="Visit my portfolio" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sajaysagar346%40gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me" /></a>
+</p>
+
+---
+
+## ✨ About Me
 
 - 🎓 Studying Computer Science (B.Tech)
-- 💻 Building full-stack apps with React, Node.js, Express, and MongoDB
-- 🤖 Exploring AI applications and agent workflows with Python and LangGraph
-- 📍 Bareilly, Uttar Pradesh, India
+- 🌐 Building full-stack apps with React, Node.js, Express, and MongoDB
+- 🧠 Exploring Python, LangGraph, and AI-powered workflows
 - 🎯 Interested in web developer and software developer opportunities
 
-## Selected projects
+## 🚀 Featured Projects
 
-- [**AI-powered Smart Job Portal**](https://github.com/AjaySagar9/AI-powered-Smart-Job-Portal) — A full-stack job portal built with React, TypeScript, Express, PostgreSQL, and Prisma.
-- [**Windows Desktop AI Agent**](https://github.com/AjaySagar9/Agent-1.0) — A Windows assistant with LLM tool use, voice input, and desktop automation.
-- [**AI Job Application Tracker**](https://github.com/AjaySagar9/AI-JOB-TRACKER) — Tracks job applications from email and presents their status in a dashboard, with optional Gemini-powered classification.
-- [**Personal Finance LangGraph Agent**](https://github.com/AjaySagar9/Personal-Finance-LangGraph-Agent) — A multi-agent project for analyzing income, expenses, savings, and financial health.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://github.com/AjaySagar9/AI-powered-Smart-Job-Portal">AI-powered Smart Job Portal</a></h3>
+      <p>A full-stack job portal built with React, TypeScript, Express, PostgreSQL, and Prisma.</p>
+      <p><strong>🧰 Stack:</strong> React · TypeScript · Express · PostgreSQL · Prisma</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📬 <a href="https://github.com/AjaySagar9/AI-JOB-TRACKER">AI Job Application Tracker</a></h3>
+      <p>Classifies job-application emails and presents application status in a dashboard, with optional Gemini support.</p>
+      <p><strong>🧰 Stack:</strong> Python · FastAPI · Gemini · Docker</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🖥️ <a href="https://github.com/AjaySagar9/Agent-1.0">Windows Desktop AI Agent</a></h3>
+      <p>A Windows assistant with LLM tool use, voice input, and desktop automation.</p>
+      <p><strong>🧰 Stack:</strong> Python · OpenAI · Anthropic · Ollama</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💰 <a href="https://github.com/AjaySagar9/Personal-Finance-LangGraph-Agent">Personal Finance LangGraph Agent</a></h3>
+      <p>A multi-agent project for analyzing income, expenses, savings, and financial health.</p>
+      <p><strong>🧰 Stack:</strong> Python · LangGraph · LangChain</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🎓 E Learning System</h3>
+      <p>Explore my live e-learning project.</p>
+      <p><a href="https://e-learning-system-1-ki0w.onrender.com/">🌐 Open live project</a></p>
+    </td>
+  </tr>
+</table>
 
-## Tech stack
+## 🧰 Tech Stack
 
-- **Languages:** C, HTML/CSS, Java, JavaScript, Python, TypeScript
-- **Frontend:** React, Next.js, Vue.js, Vite, Tailwind CSS
-- **Backend and data:** Node.js, Express, MongoDB, PostgreSQL, Prisma, Firebase
-- **AI and automation:** LangGraph, Gemini API, Selenium
-- **Tools:** Google Cloud, Nginx, Git, GitHub, GitLab, GitHub Actions, Cypress, OpenCV, Matplotlib, Canva, Figma, Render, Vercel, Nodemon
+**🌐 Web development**
 
-## Find me online
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-- [GitHub repositories](https://github.com/AjaySagar9?tab=repositories)
-- [LinkedIn](https://www.linkedin.com/in/engineerajay/)
-- [Portfolio](https://www.iamajaysagar.me)
-- [sajaysagar346@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=sajaysagar346%40gmail.com)
+**🧠 AI and data**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+
+**⚙️ Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/engineerajay/">💼 LinkedIn</a>
+  &nbsp; • &nbsp;
+  <a href="https://www.iamajaysagar.me">🌐 Portfolio</a>
+  &nbsp; • &nbsp;
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sajaysagar346%40gmail.com">📧 sajaysagar346@gmail.com</a>
+</p>
+
+<p align="center"><em>“Building Intelligent Web Apps That Think, Learn &amp; Grow.”</em></p>
