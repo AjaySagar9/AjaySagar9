@@ -5,7 +5,7 @@ I'm a B.Tech Computer Science student from Bareilly, India, interested in web an
 [![GitHub](https://img.shields.io/badge/GitHub-AjaySagar9-181717?style=flat&logo=github)](https://github.com/AjaySagar9)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/engineerajay/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=flat&logo=google-chrome&logoColor=white)](https://www.iamajaysagar.me)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sajaysagar346@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=sajaysagar346%40gmail.com)
 
 ## About me
 
@@ -35,4 +35,4 @@ I'm a B.Tech Computer Science student from Bareilly, India, interested in web an
 - [GitHub repositories](https://github.com/AjaySagar9?tab=repositories)
 - [LinkedIn](https://www.linkedin.com/in/engineerajay/)
 - [Portfolio](https://www.iamajaysagar.me)
-- [Email](mailto:sajaysagar346@gmail.com)
+- [sajaysagar346@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=sajaysagar346%40gmail.com)
