@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/linkedin-banner.png" alt="Ajay Sagar — Full Stack Developer" width="100%" />
+  <img src="./assets/Untitled Design.png" alt="Ajay Sagar — Full Stack Developer" width="100%" />
 </p>
 
 <h1 align="center">👋 Hi, I'm Ajay Sagar</h1>
