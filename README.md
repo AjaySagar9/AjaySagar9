@@ -82,7 +82,7 @@
 
 <p align="center">
   <a href="https://github.com/AjaySagar9">
-    <img src="https://github-stats-extended.vercel.app/api?username=AjaySagar9&amp;show_icons=true&amp;theme=default&amp;hide_border=true" alt="Ajay Sagar's GitHub stats" height="195" />
+    <img src="https://github-stats-extended.vercel.app/api?username=AjaySagar9&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;hide_rank=true" alt="Ajay Sagar's GitHub stats" height="195" />
   </a>
   <a href="https://git.io/streak-stats">
     <img src="https://streak-stats.demolab.com?user=AjaySagar9&amp;theme=default&amp;hide_border=true" alt="Ajay Sagar's GitHub contribution streak" height="195" />
